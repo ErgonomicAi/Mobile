@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Ergo AI",
+    "slug": "ergo-ai",
+    "scheme": "ergoai",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.ergoai.mobile"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker",
+      "expo-font"
+    ]
+  }
+}
